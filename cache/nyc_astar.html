@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_24724cdcfb016fbeba1a7094737e2e05 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_24724cdcfb016fbeba1a7094737e2e05" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_24724cdcfb016fbeba1a7094737e2e05 = L.map(
+                "map_24724cdcfb016fbeba1a7094737e2e05",
+                {
+                    center: [40.767394, -73.970728],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_7ab8537633ef9305e73d95fce25a720d = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_7ab8537633ef9305e73d95fce25a720d.addTo(map_24724cdcfb016fbeba1a7094737e2e05);
+        
+    
+            var poly_line_84eacaadac23f46130c35598e5e01233 = L.polyline(
+                [[40.7813573, -73.9624476], [40.780232, -73.9613628], [40.7795823, -73.9618327], [40.7789465, -73.9622984], [40.7783119, -73.962763], [40.7776743, -73.9632228], [40.7769914, -73.9637197], [40.7763096, -73.9642177], [40.7756852, -73.9646737], [40.7750439, -73.9651421], [40.7744056, -73.9656083], [40.7737745, -73.9660692], [40.7731391, -73.9665333], [40.7724555, -73.9670325], [40.7717837, -73.9675292], [40.771147, -73.967994], [40.7705251, -73.9684509], [40.769901, -73.968904], [40.7692758, -73.9693618], [40.7686501, -73.9698222], [40.7680278, -73.9702791], [40.767394, -73.970728], [40.766767, -73.971189], [40.7661447, -73.9716518], [40.7655257, -73.9721171], [40.7649193, -73.9725564], [40.7645689, -73.9736594], [40.7656797, -73.976244], [40.766876, -73.979076], [40.7662134, -73.9795321], [40.765521, -73.980036], [40.7648393, -73.9805314], [40.764227, -73.9809769], [40.7635954, -73.9814328], [40.7629646, -73.9818975], [40.7623476, -73.9823472], [40.7617189, -73.9828071], [40.7610948, -73.9832504], [40.7604633, -73.9837062], [40.759841, -73.984174], [40.7592226, -73.9846194], [40.7585968, -73.9850795], [40.7579634, -73.9855335]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_24724cdcfb016fbeba1a7094737e2e05);
+        
+    
+            var circle_marker_538a9af06d848ade44c1307d32a044e8 = L.circleMarker(
+                [40.7813573, -73.9624476],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_24724cdcfb016fbeba1a7094737e2e05);
+        
+    
+            circle_marker_538a9af06d848ade44c1307d32a044e8.bindTooltip(
+                `<div>
+                     start
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_841ac3c285d2bc6e7f80ac83b3549878 = L.circleMarker(
+                [40.7579634, -73.9855335],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_24724cdcfb016fbeba1a7094737e2e05);
+        
+    
+            circle_marker_841ac3c285d2bc6e7f80ac83b3549878.bindTooltip(
+                `<div>
+                     goal
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
